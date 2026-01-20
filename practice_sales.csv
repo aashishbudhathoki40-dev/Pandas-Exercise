@@ -1,0 +1,9 @@
+OrderID,Date,Store_ID,Revenue,Product,Status
+1001,01/01/2023,S01,$500.00,Laptop,Completed
+1002,01/05/2023,S02,$120.00,Mouse,Returned
+1003,01/10/2023,S01,,Monitor,Completed
+1004,02/14/2023,S03,$800.00,Laptop,Completed
+1005,02/20/2023,S02,$50.00,Mouse,Completed
+1001,01/01/2023,S01,$500.00,Laptop,Completed
+1006,03/01/2023,S04,$1200.00,Laptop,Completed
+1007,03/05/2023,S01,$300.00,Monitor,Pending

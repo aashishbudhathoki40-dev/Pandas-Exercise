@@ -1,0 +1,5 @@
+ProductID,ProductName,Category,BaseCost
+P100,Laptop,Electronics,800
+P200,Tablet,Electronics,300
+P300,Desk,Furniture,400
+P400,Chair,Furniture,100
